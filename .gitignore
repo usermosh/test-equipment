@@ -1,0 +1,26 @@
+# Git Ignore for Equipment Management System
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Sensitive configuration
+db_connection.php
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Session files
+.session/

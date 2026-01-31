@@ -1,0 +1,58 @@
+EQUIPMENT MANAGEMENT REQUIREMENTS
+NOTE: After login, proceed to form (2).
+1.	Table design
+a.	Asset Number
+b.	Serial Number
+c.	Type
+d.	Manufacturer
+e.	Year Model
+f.	Description
+g.	Branch
+h.	Department
+i.	Status
+j.	Createdby
+k.	DateCreated
+2.	Equipment Management  
+a.	A search textbox that allows the user to search an equipment based on the Asset Number, Serial Number, Type, and Department.  
+b.	A table that displays the Asset Number, Serial Number, Type, Branch, Status, and Createdby.
+c.	Add button that will allows the user to go to the add equipment form (2).   
+d.	Update button that will allows the user to go to the edit equipment form (3).  
+e.	Delete button that allows the user to delete an equipment.  
+
+3.	Add Equipment  
+a.	Textbox that will allow the user to input the asset number of the new equipment.
+b.	Textbox that will allow the user to input the serial number of the new equipment.  
+c.	Dropdown that will allow the user to select the type (Monitor, CPU, Keyboard, Mouse, AVR, MAC, Printer, Projector) of the equipment.  
+d.	Textbox that will allow the user to input the manufacturer of the equipment. 
+e.	Textbox that will allow the user to input the year model of the equipment.     
+f.	Multi-line Textbox that will allow the user to input the description of the equipment. 
+g.	Dropdown that will allow the user to select the branch (Add all branches of AU) of the equipment.     
+h.	Dropdown that will allow the user to select the branch (Add all colleges and offices of AU) of the equipment.     
+i.	Save button that allows the user to save the equipment details.  
+j.	Cancel button that allows the user to go back to equipment management form (2).
+NOTE: Upon adding of new Equipment, status of it will be “WORKING” 
+ 
+4.	Update Equipment  
+a.	Label that will display the asset number of the equipment to be updated. 
+b.	Textbox that will display the current serial number and allow the user to input the new serial number of the equipment. 
+c.	Dropdown will display the current type of the equipment to be updated and will allows the user to select the type (Monitor, CPU, Keyboard, Mouse, AVR, MAC, Printer, Projector) of the equipment.  
+d.	Textbox that will display the current manufacturer of the equipment and allow the user to input the manufacturer of the equipment. 
+e.	Textbox that will display the current year of the equipment and allow the user to input the year model of the equipment.     
+f.	Multi-line Textbox that will allow the user to input the description of the equipment.
+g.	Dropdown that will display the current branch of the equipment to be updated and will allow the user to select the branch (Add all branches of AU) of the equipment.
+h.	Dropdown that will display the current department of the equipment to be updated and will allow the user to select the department (Add all colleges and offices of AU) of the equipment.
+i.	Radio buttons that will display the status of the equipment to be updated and will allow the user to select the status (Working, On-repair, Retired) of the equipment.  
+j.	Save button that allows the user to save the equipment details.  
+k.	Cancel button that allows the user to go back to equipment management form. 
+
+5.	Validation 
+a.	Asset number, serial number, type, manufacturer, year model, branch, and department are required.
+b.	Asset number and serial number should be unique.
+c.	Year should only be numeric.
+d.	Year should contain 4 numbers only.
+
+6.	LOGS
+a.	Logs for updating and deleting equipment.
+
+
+
